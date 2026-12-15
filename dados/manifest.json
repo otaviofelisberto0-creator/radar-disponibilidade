@@ -1,10 +1,10 @@
 {
   "versao": 2,
-  "ultimaAtualizacao": "2026-12-14",
-  "arquivoAtual": "radar-2026-12-14.json",
+  "ultimaAtualizacao": "2026-12-15",
+  "arquivoAtual": "radar-2026-12-15.json",
   "backlog": {
-    "ultimaAtualizacao": "2026-12-14",
-    "arquivoAtual": "backlog-2026-12-14.json"
+    "ultimaAtualizacao": "2026-12-15",
+    "arquivoAtual": "backlog-2026-12-15.json"
   },
   "bases": [
     {
@@ -206,6 +206,10 @@
     {
       "data": "2026-12-14",
       "arquivo": "radar-2026-12-14.json"
+    },
+    {
+      "data": "2026-12-15",
+      "arquivo": "radar-2026-12-15.json"
     }
   ],
   "basesBacklog": [
@@ -332,6 +336,10 @@
     {
       "data": "2026-12-14",
       "arquivo": "backlog-2026-12-14.json"
+    },
+    {
+      "data": "2026-12-15",
+      "arquivo": "backlog-2026-12-15.json"
     }
   ]
 }
