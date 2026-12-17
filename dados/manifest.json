@@ -3,8 +3,8 @@
   "ultimaAtualizacao": "2026-12-16",
   "arquivoAtual": "radar-2026-12-16.json",
   "backlog": {
-    "ultimaAtualizacao": "2026-12-17",
-    "arquivoAtual": "backlog-2026-12-17.json"
+    "ultimaAtualizacao": "2026-12-16",
+    "arquivoAtual": "backlog-2026-12-16.json"
   },
   "bases": [
     {
@@ -348,10 +348,6 @@
     {
       "data": "2026-12-16",
       "arquivo": "backlog-2026-12-16.json"
-    },
-    {
-      "data": "2026-12-17",
-      "arquivo": "backlog-2026-12-17.json"
     }
   ]
 }
